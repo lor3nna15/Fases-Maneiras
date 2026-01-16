@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Frases Maneiras</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barriecito&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aladin&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+      body {
+        background-color: LightSteelBlue;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+      }
+
+      h1 {
+        font-size: 42px;
+        margin-top: 30px;
+        margin-bottom: 2px;
+        display: block;
+        opacity: 0;
+        animation: aparecer 1s forwards;
+      }
+
+      .fonte-frases {
+        font-family: 'Barriecito', cursive;
+        font-weight: 700;
+        color: #E0FFFF;
+      }
+
+      .estrela-pequena {
+        font-family: 'Mulish', sans-serif;
+        font-weight: 700;
+        color: #FFF8DC;
+        font-size: 24px;
+      }
+
+      .fonte-maneiras {
+        font-family: 'Gravitas One', cursive;
+        color: Cornsilk;
+      }
+
+      .subtitulo {
+        font-family: 'TASA Explorer', sans-serif;
+        font-size: 16px;
+        color: Cornsilk;
+        margin-top: 0;
+        opacity: 0;
+        animation: aparecer 1s forwards;
+        animation-delay: 2s;
+        display: block;
+      }
+
+      .descricao {
+        font-family: 'Tinos', serif;
+        font-size: 18px;
+        color: white;
+        margin: 10px 20px;
+        text-align: center;
+      }
+
+      /* Animação */
+      @keyframes aparecer {
+        to { opacity: 1; }
+      }
+
+      /* Bloco de frases */
+      .bloco-frases {
+        background-color: LightSteelBlue;
+        padding: 20px;
+        margin-top: 20px;
+      }
+
+      .caixa-frase {
+        background-color: Cornsilk;
+        border-radius: 10px;
+        padding: 15px;
+        margin: 10px 0;
+        margin-left: 20px;
+        width: 70%;
+        font-size: 18px;
+        text-align: left;
+        color: LightSteelBlue;
+        position: relative;
+      }
+
+      .texto-frase {
+        display: block;
+        font-family: 'Aladin', cursive;
+        font-size: 20px;
+        color: LightSteelBlue;
+      }
+
+      .nome-amigo {
+        font-size: 14px;
+        color: LightSteelBlue;
+        margin-top: 8px;
+      }
+
+      /* Botão de copiar com símbolo ✶ */
+      .botao-copiar {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        padding: 0;
+        font-size: 18px;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+        color: LightSteelBlue;
+      }
+
+      .botao-copiar:hover {
+        color: #FFD700;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <h1>
+      <span class="estrela-pequena">✧</span>
+      <span class="fonte-frases">✮</span>
+      <span class="fonte-frases"> Frases </span>
+      <span class="fonte-frases">✮</span>
+      <span class="estrela-pequena">✧</span>
+      <span class="fonte-maneiras"> Maneiras</span>
+    </h1>
+
+    <p class="subtitulo">"Frases maneirísticamente maneiras pra vida"</p>
+
+    <p class="descricao">
+      Oiii, seja bem vindo ao site de frases maneiras mais maneiro do mundo!!! 
+      Nem todas as frases são autorais, mas é através desses autores que elas se tornam importantes pra mim.
+      Espero que você encontre algo aqui que te faça sorrir de um jeito maneiro. :)
+    </p>
+
+    <!-- Bloco de frases -->
+    <div class="bloco-frases">
+      <div class="caixa-frase">
+        <span class="texto-frase">“Tá pensando que berimbau é gaita?”</span>
+        <div class="nome-amigo">– Pai do Gustavo</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">“Seja você mesmo!”</span>
+        <div class="nome-amigo">– O cara mais medíocre de todos, Leonardo Sanches</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">“A compreensão da maneirisse de uma frase tá limitada na maneirisse de quem lê”</span>
+        <div class="nome-amigo">– Arthur Westphall</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">"passarinho que come pedra, sabe o c* que tem"</span>
+        <div class="nome-amigo">– Rafael Huguenin</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">“Só vai”</span>
+        <div class="nome-amigo">– Cecília</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">“Água mole, pedra dura, tanto bate até que alaga”</span>
+        <div class="nome-amigo">– Júlio</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">“O justo não se justifica”</span>
+        <div class="nome-amigo">– Jayme Furtado</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">“Não há nada ruim, que não possa piorar”</span>
+        <div class="nome-amigo">– Marii&lt;3</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">"Talvez "para sempre" tenha sido uma palavra para memórias e não para pessoas".</span>
+        <div class="nome-amigo">– Rodrigo Demiris</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">“Tchuquirril mailiu”</span>
+        <div class="nome-amigo">– Paulinho, o Terrível do Irajá</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">“Deus é bom o tempo inteiro”</span>
+        <div class="nome-amigo">– Vovó Célia</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">“Nem tanto nem tampouco”</span>
+        <div class="nome-amigo">– Lindalva da Silva</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">“Está tudo bem!! Sabem porque? Por que eu cheguei!!!”</span>
+        <div class="nome-amigo">– Jhonatas Jhon Jhon</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+      <div class="caixa-frase">
+        <span class="texto-frase">"Existem infinitos maiores do que outros"</span>
+        <div class="nome-amigo">– Samuel matemático</div>
+        <button class="botao-copiar" onclick="copiarTexto(this)">✶</button>
+      </div>
+    </div>
+
+    <!-- Script para copiar texto -->
+    <script>
+      function copiarTexto(botao) {
+        const caixa = botao.parentElement;
+        const frase = caixa.querySelector('.texto-frase').innerText.trim();
+        const nome = caixa.querySelector('.nome-amigo').innerText.trim();
+        const textoCompleto = frase + " " + nome;
+
+        navigator.clipboard.writeText(textoCompleto).then(() => {
+          alert('Frase copiada!');
+        });
+      }
+    </script>
+
+  </body>
+</html>
